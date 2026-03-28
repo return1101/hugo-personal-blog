@@ -1,0 +1,285 @@
+{{ define "main" }}
+<div class="page">
+
+  <header class="top-header">
+    <h1 class="site-name">return1101</h1>
+    <p class="site-tagline">web scraping · reverse engineering · devops automation · jailbreak</p>
+    <p class="seo-text">
+      Advanced tutorials on <strong>web scraping</strong>, mobile <strong>API reverse engineering</strong>,
+      DevOps automation, protection bypass, <strong>iOS jailbreak</strong> and Android root.
+      Everything you need to extract data, understand how apps work
+      and build robust automation systems — with real code and ethical methods.
+    </p>
+  </header>
+
+  <div class="accordion">
+    <div class="acc-item">
+      <button class="acc-btn" onclick="toggleAcc(this)">
+        <span class="acc-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+        <span class="acc-title">cat about-this-blog.md</span>
+        <span class="acc-chevron">▶</span>
+      </button>
+
+        <div class="acc-body">
+          <p>
+              Let's cut the crap: <strong>Web Scraping</strong> at scale isn't about writing a small script; it's about <strong>Infrastructure Engineering</strong>. If you're trying to pull millions of data points using a single IP and a basic header, you're going to get nuked by <strong>Cloudflare, Akamai, or DataDome</strong> before your first successful request. This blog is dedicated to the <strong>DevOps side of data extraction</strong>—building resilient, stealthy, and distributed systems that treat the web like a giant, queryable database.
+          </p>
+
+          <br>
+
+          <h3>1. The DevOps of Scraping: Scalability & Resilience</h3>
+          <p>
+              When you move from scraping a hundred pages to <strong>scraping a hundred million</strong>, your biggest enemy isn't the code—it's the <strong>infrastructure</strong>. I write about deploying <strong>containerized scrapers</strong> using <strong>Docker and Kubernetes</strong> to handle massive workloads. We talk about <strong>auto-scaling nodes</strong> based on queue depth and how to use <strong>horizontal pod autoscaling</strong> to crush huge crawl jobs in record time. 
+          </p>
+          <p>
+              Managing a fleet of scrapers requires serious <strong>monitoring and logging</strong>. I dive into setting up <strong>Prometheus and Grafana dashboards</strong> to track 200 OK vs. 403 Forbidden rates in real-time. If your success rate drops, you need to know <em>exactly</em> which proxy provider or which user-agent rotation logic is failing. This is <strong>Reliability Engineering</strong> applied to data harvesting.
+          </p>
+
+          <br>
+
+          <h3>2. Server Hardening & Stealth Networking</h3>
+          <p>
+              Your <strong>server fingerprint</strong> is your biggest snitch. Modern anti-bot systems look at more than just your IP. They look at your <strong>TCP/IP stack fingerprint</strong>, your <strong>TLS handshake</strong>, and even the hardware acceleration of your headless browsers. I document how to configure <strong>Nginx reverse proxies</strong> and custom <strong>Traefik setups</strong> to mask your scrapers' true identity.
+          </p>
+          <p>
+              We explore the world of <strong>Residential and Mobile Proxies</strong>—the only way to scrape high-security targets without getting blacklisted. I explain how to build your own <strong>proxy rotator</strong> and how to implement <strong>session persistence</strong> so you don't look like a bot jumping between continents every two seconds. If you want to stay under the radar, you need to understand <strong>network layers</strong>, not just application code.
+          </p>
+
+          <br>
+
+          <h3>3. Advanced Data Extraction Solutions</h3>
+          <p>
+              Standard HTML parsing is for kids. The real game is in <strong>Reverse Engineering APIs</strong> and intercepting <strong>XHR requests</strong>. I show you how to use <strong>Mitmproxy and Wireshark</strong> to sniff out the private APIs that mobile apps and modern SPAs (Single Page Applications) use. Why scrape messy HTML when you can get clean <strong>JSON data</strong> directly from the source?
+          </p>
+          <p>
+              We also tackle <strong>Headless Browser Orchestration</strong>. Running Chrome is expensive in terms of CPU and RAM. I share tips on optimizing <strong>Playwright and Puppeteer clusters</strong>, using <strong>stealth plugins</strong> to bypass <code>navigator.webdriver</code> detection, and managing <strong>browser contexts</strong> to mimic real human behavior. We talk about <strong>DOM navigation</strong>, shadow DOMs, and handling complex <strong>JavaScript-heavy environments</strong> where traditional scrapers fail.
+          </p>
+
+          <br>
+
+          <h3>4. Database Architecture for Massive Datasets</h3>
+          <p>
+              What do you do once you have 500GB of raw data? You can't just shove it into a flat CSV file. I cover <strong>Big Data storage solutions</strong> like <strong>Elasticsearch</strong> for fast searching, <strong>PostgreSQL with TimescaleDB</strong> for time-series data, and <strong>NoSQL databases like MongoDB or Cassandra</strong> for unstructured web blobs. 
+          </p>
+          <p>
+              I focus on <strong>ETL (Extract, Transform, Load) pipelines</strong> that clean your data on the fly. We look at <strong>message brokers like RabbitMQ or Kafka</strong> to decouple your "fetchers" from your "parsers." This ensures that if your parser crashes because of a site layout change, your fetchers keep running and the data stays safe in the queue.
+          </p>
+
+          <br>
+
+          <p>
+              <strong>Bottom line:</strong> This isn't a place for "how-to-code" basics. It's a place for <strong>Systems Architects</strong> who need to extract data at the <strong>edge of possibility</strong>. Everything here is about <strong>speed, stealth, and stability</strong>. Welcome to the engine room of the data-driven world. Let's build some <strong>unblockable infrastructure</strong>.
+          </p>
+      </div>
+
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" onclick="toggleAcc(this)">
+        <span class="acc-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+        <span class="acc-title">cat what-you-will-find.md</span>
+        <span class="acc-chevron">▶</span>
+      </button>
+      <div class="acc-body">
+        <div class="acc-grid">
+          <div class="acc-col">
+            <span class="acc-col-title">🔍 Web Scraping</span>
+            <p>Cloudflare bypass, TLS fingerprinting, rotating proxies, Playwright, mitmproxy. From simple scripts to enterprise-scale.</p>
+          </div>
+          <div class="acc-col">
+            <span class="acc-col-title">📱 Mobile RE</span>
+            <p>iOS/Android traffic interception, extracting APIs from apps, SSL unpinning, Frida instrumentation.</p>
+          </div>
+          <div class="acc-col">
+            <span class="acc-col-title">🔓 Jailbreak & Root</span>
+            <p>iOS jailbreak with Dopamine, Android root with Magisk, SafetyNet bypass, useful modules.</p>
+          </div>
+          <div class="acc-col">
+            <span class="acc-col-title">⚙️ DevOps</span>
+            <p>Automation, scripting, servers, Docker, CI/CD pipelines for scraping projects at scale.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" onclick="toggleAcc(this)">
+        <span class="acc-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+        <span class="acc-title">cat disclaimer.md</span>
+        <span class="acc-chevron">▶</span>
+      </button>
+      <div class="acc-body">
+        <div class="acc-notice">
+          <span class="acc-notice-icon">⚠</span>
+          <p>All content on this blog is strictly for <strong>educational purposes</strong>. I work exclusively with public data and ethical methods. I do not encourage or support unauthorized access to private systems or violation of any platform's terms of service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="terminal-block">
+    <div class="term-left">
+      <div class="term-bar">
+        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
+        <span class="term-bartitle">whoami</span>
+      </div>
+      <div class="term-body">
+        <div class="term-line">
+          <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+          <span class="t-cmd">whoami</span>
+        </div>
+        <div class="term-output">
+          <div class="to-row"><span class="to-key">name</span><span class="to-sep">:</span><span class="to-val">return1101</span></div>
+          <div class="to-row"><span class="to-key">role</span><span class="to-sep">:</span><span class="to-val green">web scraping dev <span class="dim">+</span> devops</span></div>
+          <div class="to-row"><span class="to-key">os</span><span class="to-sep">:</span><span class="to-val">fedora linux <span class="dim">(sway/wayland)</span></span></div>
+          <div class="to-row"><span class="to-key">location</span><span class="to-sep">:</span><span class="to-val">~/internet</span></div>
+          <div class="to-row"><span class="to-key">status</span><span class="to-sep">:</span><span class="to-val online"><span class="status-dot"></span>online</span></div>
+          <div class="to-row"><span class="to-key">github</span><span class="to-sep">:</span><span class="to-val link"><a href="{{ .Site.Params.github }}">github.com/andreireporter13</a></span></div>
+          <div class="to-row"><span class="to-key">tiktok</span><span class="to-sep">:</span><span class="to-val link"><a href="{{ .Site.Params.twitter }}">@return_1101</a></span></div>
+        </div>
+        <div class="term-line mt">
+          <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+          <span class="t-cmd">cat skills.txt</span>
+        </div>
+        <div class="term-output">
+          <div class="skills-wrap">
+            {{ range .Site.Params.interests }}
+            <span class="skill{{ if .highlight }} skill-hi{{ end }}">{{ .name }}</span>
+            {{ end }}
+          </div>
+        </div>
+        <div class="term-line mt">
+          <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+          <span class="cursor-line"></span>
+        </div>
+      </div>
+    </div>
+    <div class="term-right">
+      <div class="term-bar">
+        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
+        <span class="term-bartitle">cat about.md</span>
+      </div>
+      <div class="about-body">
+        <div class="about-label">// about</div>
+        <p class="about-text">
+          I write tutorials about <span class="hl-g">web scraping</span>, reverse engineering and DevOps automation.<br><br>
+          If you have an app blocking access to your own data, or you want to automate something that takes hours manually — you're in the right place.<br><br>
+          <span class="hl-c">Everything published here is for educational purposes only.</span> I work with public data and ethical methods.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-n">{{ len .Site.RegularPages }}</span>
+            <span class="stat-l">posts</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">4</span>
+            <span class="stat-l">categories</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">∞</span>
+            <span class="stat-l">coffees</span>
+          </div>
+        </div>
+        <div class="notice-strip">
+          <span class="ns-icon">⚠</span>
+          only public data · ethical scraping practices
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="articles-block">
+    <div class="art-header">
+      <div class="art-bar">
+        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~/blog</span><span class="term-dollar">$</span>
+        <span class="term-bartitle">ls -la</span>
+      </div>
+      <div class="art-nav">
+        {{ range .Site.Menus.main }}
+        {{ if ne .Name "home" }}
+        <a href="{{ .URL }}" class="art-nav-link">{{ .Name }}</a>
+        {{ end }}
+        {{ end }}
+      </div>
+    </div>
+    <div class="art-body">
+      <div class="art-cmd-row">
+        <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
+        <span class="t-cmd">&nbsp;ls -la <span class="cmd-cat" id="cmd-cat">./all</span></span>
+        <div class="cat-pills">
+          <button class="cpill active" data-cat="all">all</button>
+          {{ range .Site.Menus.main }}
+          {{ if ne .Name "home" }}
+          <button class="cpill" data-cat="{{ .Name | lower }}">{{ .Name | lower }}</button>
+          {{ end }}
+          {{ end }}
+        </div>
+      </div>
+      <div class="file-list-header">
+        <span class="flh-date">date</span>
+        <span class="flh-name">filename</span>
+        <span class="flh-title">title</span>
+        <span class="flh-tags">tags</span>
+      </div>
+      <div class="file-list" id="file-list">
+        {{ range .Site.RegularPages }}
+        <a href="{{ .RelPermalink }}" class="file-row" data-cat="{{ .Section | lower }}">
+          <span class="file-date">{{ .Date.Format "Jan 02" }}</span>
+          <span class="file-name">{{ with .File }}{{ .BaseFileName }}.md{{ else }}post.md{{ end }}</span>
+          <span class="file-title">{{ .Title }}</span>
+          <span class="file-tags">{{ with .Params.tags }}{{ range first 2 . }}<span class="ftag">{{ . }}</span>{{ end }}{{ end }}</span>
+        </a>
+        {{ end }}
+      </div>
+      <div class="load-row" id="load-row">
+        <span class="t-prompt dim"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
+        <button class="load-btn" id="load-btn" onclick="loadMore()">load more <span id="load-remaining"></span></button>
+      </div>
+      <div class="art-cmd-row">
+        <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
+        <span class="cursor-line"></span>
+      </div>
+    </div>
+  </section>
+
+</div>
+<script>
+const PER = 8; let vis = PER; let cat = 'all';
+function rows() { return Array.from(document.querySelectorAll('.file-row')); }
+function filtered() { return rows().filter(r => cat === 'all' || r.dataset.cat === cat); }
+function render() {
+  rows().forEach(r => r.style.display = 'none');
+  const f = filtered();
+  const rem = f.length - vis;
+  f.forEach((r, i) => r.style.display = i < vis ? '' : 'none');
+  document.getElementById('cmd-cat').textContent = cat === 'all' ? './all' : './' + cat;
+  const lrow = document.getElementById('load-row');
+  const lr = document.getElementById('load-remaining');
+  if (rem > 0) { lrow.style.display = 'flex'; lr.textContent = '(' + rem + ' more)'; }
+  else { lrow.style.display = 'none'; }
+}
+function loadMore() { vis += PER; render(); }
+document.querySelectorAll('.cpill').forEach(b => {
+  b.addEventListener('click', function() {
+    document.querySelectorAll('.cpill').forEach(x => x.classList.remove('active'));
+    this.classList.add('active');
+    cat = this.dataset.cat; vis = PER; render();
+  });
+});
+render();
+function toggleAcc(btn) {
+  const item = btn.closest('.acc-item');
+  const body = item.querySelector('.acc-body');
+  const chevron = btn.querySelector('.acc-chevron');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.acc-item.open').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.acc-body').style.maxHeight = null;
+    i.querySelector('.acc-chevron').textContent = '▶';
+  });
+  if (!isOpen) {
+    item.classList.add('open');
+    body.style.maxHeight = body.scrollHeight + 'px';
+    chevron.textContent = '▼';
+  }
+}
+</script>
+{{ end }}

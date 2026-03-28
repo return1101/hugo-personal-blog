@@ -1,0 +1,68 @@
+baseURL = "http://localhost:1313/"
+languageCode = "en-us"
+title = "return1101 - Web Scraping & DevOps"
+theme = "hacker"
+
+[params]
+  description = "Advanced tutorials on web scraping, reverse engineering, API extraction, and DevOps automation. Learn to bypass protections ethically and build robust scraping systems."
+  author = "return1101"
+  location = "~/internet"
+  status = "Online"
+  github = "#"
+  twitter = "#"
+  email = "#"
+  ga_id = "G-XXXXXXXXXX"
+
+[[params.interests]]
+  name = "Web Scraping"
+  highlight = true
+[[params.interests]]
+  name = "MitmProxy"
+[[params.interests]]
+  name = "Burp Suite"
+[[params.interests]]
+  name = "Root Phones"
+  highlight = true
+[[params.interests]]
+  name = "Jailbreak"
+  highlight = true
+[[params.interests]]
+  name = "Bypass Protection"
+[[params.interests]]
+  name = "Reverse Engineering"
+[[params.interests]]
+  name = "Automation"
+[[params.interests]]
+  name = "Servers"
+[[params.interests]]
+  name = "Bots"
+[[params.interests]]
+  name = "API Scraping"
+[[params.interests]]
+  name = "DevOps"
+
+[[menu.main]]
+  name = "home"
+  url = "/"
+  weight = 1
+[[menu.main]]
+  name = "Web-Scraping"
+  url = "/web-scraping/"
+  weight = 2
+[[menu.main]]
+  name = "jailbreak"
+  url = "/jailbreak/"
+  weight = 3
+[[menu.main]]
+  name = "rooted-android"
+  url = "/rooted-android/"
+  weight = 4
+[[menu.main]]
+  name = "devops"
+  url = "/devops/"
+  weight = 5
+
+[[menu.main]]
+  name = "gaming"
+  url = "/gaming/"
+  weight = 6

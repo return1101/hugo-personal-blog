@@ -1,0 +1,47 @@
+{{ define "main" }}
+<div class="page">
+  <header class="top-header">
+    <h1 class="site-name"><a href="/">return1101</a></h1>
+    <p class="site-tagline">web scraping · reverse engineering · devops automation</p>
+  </header>
+  <section class="articles-block">
+    <div class="art-header">
+      <div class="art-bar">
+        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~/blog/{{ .Title | lower }}</span><span class="term-dollar">$</span>
+        <span class="term-bartitle">ls -la</span>
+      </div>
+      <div class="art-nav">
+        <a href="/" class="art-nav-link nav-home">⌂ cd ~/</a>
+      </div>
+    </div>
+    <div class="art-body">
+      <div class="art-cmd-row">
+        <span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span>
+        <span class="t-cmd">&nbsp;ls -la ./{{ .Title | lower }}</span>
+      </div>
+      <div class="file-list-header">
+        <span class="flh-date">date</span>
+        <span class="flh-name">filename</span>
+        <span class="flh-title">title</span>
+        <span class="flh-tags">tags</span>
+      </div>
+      <div class="file-list">
+        {{ range .Pages }}
+        <a href="{{ .RelPermalink }}" class="file-row">
+          <span class="file-date">{{ .Date.Format "Jan 02" }}</span>
+          <span class="file-name">{{ with .File }}{{ .BaseFileName }}.md{{ else }}post.md{{ end }}</span>
+          <span class="file-title">{{ .Title }}</span>
+          <span class="file-tags">{{ with .Params.tags }}{{ range first 2 . }}<span class="ftag">{{ . }}</span>{{ end }}{{ end }}</span>
+        </a>
+        {{ else }}
+        <div class="art-cmd-row"><span class="dim">no files found.</span></div>
+        {{ end }}
+      </div>
+      <div class="art-cmd-row" style="padding-top:10px">
+        <span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog/{{ .Title | lower }}</span><span class="t-dollar">$</span>
+        <span class="cursor-line"></span>
+      </div>
+    </div>
+  </section>
+</div>
+{{ end }}
