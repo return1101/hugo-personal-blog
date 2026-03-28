@@ -8,9 +8,9 @@ theme = "hacker"
   author = "return1101"
   location = "~/internet"
   status = "Online"
-  github = "#"
-  twitter = "#"
-  email = "#"
+  github = "https://github.com/andreireporter13"
+  tiktok = "https://www.tiktok.com/@return_1101"
+  email = "contact@return1101.com"
   ga_id = "G-XXXXXXXXXX"
 
 [[params.interests]]
@@ -61,7 +61,6 @@ theme = "hacker"
   name = "devops"
   url = "/devops/"
   weight = 5
-
 [[menu.main]]
   name = "gaming"
   url = "/gaming/"

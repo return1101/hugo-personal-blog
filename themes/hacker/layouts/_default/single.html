@@ -29,6 +29,18 @@
         {{ end }}
       </div>
       <article class="post-content">{{ .Content }}</article>
+
+      <!-- Utterances comments -->
+      <div class="comments-section">
+        <script src="https://utteranc.es/client.js"
+                repo="andreireporter13/hugo-personal-blog"
+                issue-term="pathname"
+                theme="github-dark"
+                crossorigin="anonymous"
+                async>
+        </script>
+      </div>
+
       <div class="single-footer">
         <a href="/" class="footer-btn btn-home"><span>⌂</span> cd ~/</a>
         <a href="{{ .Section | relURL }}" class="footer-btn btn-section">cd ../{{ .Section }}</a>
