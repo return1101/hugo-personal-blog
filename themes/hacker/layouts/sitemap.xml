@@ -1,0 +1,11 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {{ range .Data.Pages }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <lastmod>{{ .Date.Format "2006-01-02" }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>{{ if .IsHome }}1.0{{ else if eq .Section "" }}0.8{{ else }}0.7{{ end }}</priority>
+  </url>
+  {{ end }}
+</urlset>

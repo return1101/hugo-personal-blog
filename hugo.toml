@@ -1,7 +1,12 @@
-baseURL = "http://localhost:1313/"
+baseURL = "https://return1101.com/"
 languageCode = "en-us"
 title = "return1101 - Web Scraping & DevOps"
 theme = "hacker"
+
+enableRobotsTXT = true
+[server]
+  liveReloadPort = 443
+
 
 [params]
   description = "Advanced tutorials on web scraping, reverse engineering, API extraction, and DevOps automation. Learn to bypass protections ethically and build robust scraping systems."
@@ -12,6 +17,7 @@ theme = "hacker"
   tiktok = "https://www.tiktok.com/@return_1101"
   email = "contact@return1101.com"
   ga_id = "G-XXXXXXXXXX"
+  favicon = "favicon.ico"
 
 [[params.interests]]
   name = "Web Scraping"

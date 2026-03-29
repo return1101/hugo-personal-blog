@@ -17,9 +17,9 @@ If you’re still copy-pasting CSS selectors and hoping for the best, you're jus
 
 We aren't here to fanboy over one specific tool. We are here to find the **most efficient way** to move data. Our laboratory will be running side-by-side benchmarks on everything:
 
-* **Librării și Framework-uri:** Vom toca mărunt tot ce e nou pe piață. De la clasicele Python (Scrapy, Selenium, Beautiful Soup) până la noile bestii în **Go (Colly)** sau **Rust (Crawler)**.
-* **Limbaje Eficiente:** Cine gestionează mai bine mii de thread-uri? Cine consumă mai puțin RAM când avem 500 de instanțe pornite? Facem teste brute între Node.js, Python și limbajele compilate.
-* **Headless vs. API Interception:** Căutăm mereu calea de minimă rezistență. De ce să randezi tot site-ul când poți intercepta direct apelurile XHR/JSON din spate?
+* **Libraries and Frameworks:** We’re going to tear apart everything new on the market. From the classic Python stacks (Scrapy, Selenium, Beautiful Soup) to the modern beasts in **Go (Colly)** or **Rust (Crawler)**.
+* **High-Efficiency Languages:** Who handles thousands of threads better? Who consumes the least RAM when running 500 concurrent instances? We run raw benchmarks between Node.js, Python, and compiled languages.
+* **Headless vs. API Interception:** We’re always looking for the path of least resistance. Why render the entire site when you can directly intercept the underlying XHR/JSON calls?
 
 ---
 
@@ -27,24 +27,24 @@ We aren't here to fanboy over one specific tool. We are here to find the **most 
 
 The web is an evolving ecosystem, and our "spiders" need to be smarter. We are on a constant hunt for cutting-edge techniques that make our scrapers **unblockable and autonomous**:
 
-* **Dynamic Fingerprinting:** Cum să părem browser-e reale la nivel de kernel (TCP/IP fingerprinting) și TLS.
-* **AI-Powered Navigation:** Automatizări care nu crapă când se schimbă un ID în HTML, ci "înțeleg" structura paginii și se adaptează singure.
-* **Stealth Networking:** Gestionarea pool-urilor de proxy-uri rezidențiale și mobile pentru a rămâne sub radarul celor mai dure sisteme anti-bot.
+* **Dynamic Fingerprinting:** How to mimic real browsers at the kernel level (TCP/IP fingerprinting) and through advanced TLS handshakes.
+* **AI-Powered Navigation:** Automations that don't break when an HTML ID changes, but instead "understand" the page structure and adapt on the fly.
+* **Stealth Networking:** Managing residential and mobile proxy pools to stay under the radar of even the toughest anti-bot systems.
 
 ---
 
 ## 3. Something Mega WOW: Radical Engineering
 
-Vrem să facem ceva cu adevărat masiv. Nu doar un script care rulează pe laptop, ci **Data Engines** care pot "înghiți" întregi sectoare de internet:
+We want to build something truly massive. Not just a script running on a laptop, but **Data Engines** capable of "swallowing" entire sectors of the internet:
 
-* **Self-Healing Clusters:** Infrastructuri de scraping pe Kubernetes care își dau restart singure sau își schimbă IP-ul imediat ce detectează un ban.
-* **Real-time Pipelines:** Trimitem datele direct în Kafka sau Redis la viteze de GB pe secundă.
-* **Behavioral Mimicry:** Automatizări care imită perfect mișcările umane, pauzele de citit și ritmul de tastare.
+* **Self-Healing Clusters:** Scraping infrastructures on Kubernetes that auto-restart or rotate IPs the second a ban is detected.
+* **Real-time Pipelines:** Streaming data directly into Kafka or Redis at gigabyte-per-second speeds.
+* **Behavioral Mimicry:** Automations that perfectly simulate human movements, reading pauses, and typing rhythms.
 
 ---
 
 ## The Vision
 
-Acesta este locul unde experimentăm cu tot ce e nou. Dacă apare o librărie nouă pe GitHub care promite viteze de 10 ori mai mari, o instalăm, o testăm și o punem la treabă. Nu ne oprim până nu găsim configurația perfectă.
+This is the place where we experiment with everything new. If a new library pops up on GitHub promising 10x speeds, we install it, test it, and put it to work. We don't stop until we find the perfect configuration.
 
 **The forge is hot. The spiders are hungry. Let's build something mega wow.**
