@@ -15,7 +15,7 @@
   <div class="accordion">
     <div class="acc-item">
       <button class="acc-btn" onclick="toggleAcc(this)">
-        <span class="acc-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+        <span class="acc-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
         <span class="acc-title">cat about-this-blog.md</span>
         <span class="acc-chevron">▶</span>
       </button>
@@ -75,7 +75,7 @@
     </div>
     <div class="acc-item">
       <button class="acc-btn" onclick="toggleAcc(this)">
-        <span class="acc-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+        <span class="acc-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
         <span class="acc-title">cat what-you-will-find.md</span>
         <span class="acc-chevron">▶</span>
       </button>
@@ -102,7 +102,7 @@
     </div>
     <div class="acc-item">
       <button class="acc-btn" onclick="toggleAcc(this)">
-        <span class="acc-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+        <span class="acc-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
         <span class="acc-title">cat disclaimer.md</span>
         <span class="acc-chevron">▶</span>
       </button>
@@ -118,26 +118,26 @@
   <section class="terminal-block">
     <div class="term-left">
       <div class="term-bar">
-        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
+        <span class="term-user">return1101@arch</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
         <span class="term-bartitle">whoami</span>
       </div>
       <div class="term-body">
         <div class="term-line">
-          <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+          <span class="t-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
           <span class="t-cmd">whoami</span>
         </div>
         <div class="term-output">
           <div class="to-row"><span class="to-key">name</span><span class="to-sep">:</span><span class="to-val">return1101</span></div>
           <div class="to-row"><span class="to-key">role</span><span class="to-sep">:</span><span class="to-val green">web scraping dev <span class="dim">+</span> devops</span></div>
-          <div class="to-row"><span class="to-key">os</span><span class="to-sep">:</span><span class="to-val">fedora linux <span class="dim">(sway/wayland)</span></span></div>
+          <div class="to-row"><span class="to-key">os</span><span class="to-sep">:</span><span class="to-val">arch linux <span class="dim">(sway/wayland)</span></span></div>
           <div class="to-row"><span class="to-key">location</span><span class="to-sep">:</span><span class="to-val">~/internet</span></div>
           <div class="to-row"><span class="to-key">status</span><span class="to-sep">:</span><span class="to-val online"><span class="status-dot"></span>online</span></div>
-          <div class="to-row"><span class="to-key">github</span><span class="to-sep">:</span><span class="to-val link"><a href="{{ .Site.Params.github }}">github.com/andreireporter13</a></span></div>
+          <div class="to-row"><span class="to-key">github</span><span class="to-sep">:</span><span class="to-val link"><a href="{{ .Site.Params.github }}">{{ .Site.Params.github | strings.TrimPrefix "https://" }}</a></span></div>
           <div class="to-row"><span class="to-key">email</span><span class="to-sep">:</span><span class="to-val link"><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></span></div>
           <div class="to-row"><span class="to-key">tiktok</span><span class="to-sep">:</span><span class="to-val link"><a href="{{ .Site.Params.tiktok }}">@return_1101</a></span></div>
         </div>
         <div class="term-line mt">
-          <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+          <span class="t-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
           <span class="t-cmd">cat skills.txt</span>
         </div>
         <div class="term-output">
@@ -148,14 +148,14 @@
           </div>
         </div>
         <div class="term-line mt">
-          <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
+          <span class="t-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~</span><span class="t-dollar">$</span></span>
           <span class="cursor-line"></span>
         </div>
       </div>
     </div>
     <div class="term-right">
       <div class="term-bar">
-        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
+        <span class="term-user">return1101@arch</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
         <span class="term-bartitle">cat about.md</span>
       </div>
       <div class="about-body">
@@ -171,7 +171,7 @@
             <span class="stat-l">posts</span>
           </div>
           <div class="stat">
-            <span class="stat-n">4</span>
+            <span class="stat-n">{{ sub (len .Site.Menus.main) 1 }}</span>
             <span class="stat-l">categories</span>
           </div>
           <div class="stat">
@@ -190,7 +190,7 @@
   <section class="articles-block">
     <div class="art-header">
       <div class="art-bar">
-        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~/blog</span><span class="term-dollar">$</span>
+        <span class="term-user">return1101@arch</span><span class="term-sep">:</span><span class="term-path">~/blog</span><span class="term-dollar">$</span>
         <span class="term-bartitle">ls -la</span>
       </div>
       <div class="art-nav">
@@ -203,7 +203,7 @@
     </div>
     <div class="art-body">
       <div class="art-cmd-row">
-        <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
+        <span class="t-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
         <span class="t-cmd">&nbsp;ls -la <span class="cmd-cat" id="cmd-cat">./all</span></span>
         <div class="cat-pills">
           <button class="cpill active" data-cat="all">all</button>
@@ -222,7 +222,7 @@
       </div>
       <div class="file-list" id="file-list">
         {{ range .Site.RegularPages }}
-        <a href="{{ .RelPermalink }}" class="file-row" data-cat="{{ .Section | lower }}">
+        <a href="{{ .RelPermalink }}" class="file-row" data-cat="{{ with .Params.filter_as }}{{ . | lower }}{{ else }}{{ .Section | lower }}{{ end }}">
           <span class="file-date">{{ .Date.Format "Jan 02" }}</span>
           <span class="file-name">{{ with .File }}{{ .BaseFileName }}.md{{ else }}post.md{{ end }}</span>
           <span class="file-title">{{ .Title }}</span>
@@ -231,11 +231,11 @@
         {{ end }}
       </div>
       <div class="load-row" id="load-row">
-        <span class="t-prompt dim"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
+        <span class="t-prompt dim"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
         <button class="load-btn" id="load-btn" onclick="loadMore()">load more <span id="load-remaining"></span></button>
       </div>
       <div class="art-cmd-row">
-        <span class="t-prompt"><span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
+        <span class="t-prompt"><span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span></span>
         <span class="cursor-line"></span>
       </div>
     </div>

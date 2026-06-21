@@ -1,37 +1,17 @@
-# BEGIN Cloudflare Managed content
-User-agent: *
-Content-Signal: search=yes,ai-train=no
+# ── Search engines — welcome ────────────────────────────────────
+User-agent: Googlebot
 Allow: /
 
-User-agent: Amazonbot
-Disallow: /
+User-agent: Bingbot
+Allow: /
 
-User-agent: Applebot-Extended
-Disallow: /
+User-agent: DuckDuckBot
+Allow: /
 
-User-agent: Bytespider
-Disallow: /
+User-agent: Slurp
+Allow: /
 
-User-agent: CCBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: CloudflareBrowserRenderingCrawler
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: GPTBot
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-# END Cloudflare Managed Content
-
-# AI Crawlers - Blocked
+# ── AI training crawlers — blocked ──────────────────────────────
 User-agent: GPTBot
 Disallow: /
 
@@ -41,22 +21,22 @@ Disallow: /
 User-agent: Google-Extended
 Disallow: /
 
-User-agent: Googlebot-Extended
-Disallow: /
-
 User-agent: PerplexityBot
 Disallow: /
 
-User-agent: Claude-Web
+User-agent: ClaudeBot
 Disallow: /
 
-User-agent: ClaudeBot
+User-agent: Claude-Web
 Disallow: /
 
 User-agent: anthropic-ai
 Disallow: /
 
 User-agent: cohere-ai
+Disallow: /
+
+User-agent: MistralAI
 Disallow: /
 
 User-agent: YouBot
@@ -80,16 +60,7 @@ Disallow: /
 User-agent: FacebookBot
 Disallow: /
 
-User-agent: Omgilibot
-Disallow: /
-
 User-agent: Diffbot
-Disallow: /
-
-User-agent: ImagesiftBot
-Disallow: /
-
-User-agent: Timpibot
 Disallow: /
 
 User-agent: PetalBot
@@ -110,33 +81,21 @@ Disallow: /
 User-agent: DuckAssistBot
 Disallow: /
 
-User-agent: MistralAI
-Disallow: /
-
+# ── Scrapers — blocked ──────────────────────────────────────────
 User-agent: Scrapy
 Disallow: /
 
-# Allow normal search engines
-User-agent: Googlebot
-Allow: /
+User-agent: Omgilibot
+Disallow: /
 
-User-agent: Bingbot
-Allow: /
+User-agent: ImagesiftBot
+Disallow: /
 
-User-agent: Slurp
-Allow: /
+User-agent: Timpibot
+Disallow: /
 
-User-agent: DuckDuckBot
-Allow: /
-
-# Site rules
+# ── Everyone else — allowed ──────────────────────────────────────
 User-agent: *
 Allow: /
-Disallow: /wp-admin/
-Disallow: /wp-login.php
-Disallow: /setup-config.php
-Disallow: /wordpress/
-Disallow: /phpmyadmin/
-Disallow: /.env
 
 Sitemap: {{ .Site.BaseURL }}sitemap.xml

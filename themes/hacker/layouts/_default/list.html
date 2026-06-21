@@ -1,13 +1,14 @@
 {{ define "main" }}
 <div class="page">
   <header class="top-header">
-    <h1 class="site-name"><a href="/">return1101</a></h1>
+    <p class="site-name"><a href="/">return1101</a></p>
+    <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">{{ .Title }}</h1>
     <p class="site-tagline">web scraping · reverse engineering · devops automation</p>
   </header>
   <section class="articles-block">
     <div class="art-header">
       <div class="art-bar">
-        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~/blog/{{ .Title | lower }}</span><span class="term-dollar">$</span>
+        <span class="term-user">return1101@arch</span><span class="term-sep">:</span><span class="term-path">~/blog/{{ .Title | lower }}</span><span class="term-dollar">$</span>
         <span class="term-bartitle">ls -la</span>
       </div>
       <div class="art-nav">
@@ -16,7 +17,7 @@
     </div>
     <div class="art-body">
       <div class="art-cmd-row">
-        <span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span>
+        <span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~/blog</span><span class="t-dollar">$</span>
         <span class="t-cmd">&nbsp;ls -la ./{{ .Title | lower }}</span>
       </div>
       <div class="file-list-header">
@@ -38,7 +39,7 @@
         {{ end }}
       </div>
       <div class="art-cmd-row" style="padding-top:10px">
-        <span class="t-user">return1101@fedora</span><span class="t-sep">:</span><span class="t-path">~/blog/{{ .Title | lower }}</span><span class="t-dollar">$</span>
+        <span class="t-user">return1101@arch</span><span class="t-sep">:</span><span class="t-path">~/blog/{{ .Title | lower }}</span><span class="t-dollar">$</span>
         <span class="cursor-line"></span>
       </div>
     </div>

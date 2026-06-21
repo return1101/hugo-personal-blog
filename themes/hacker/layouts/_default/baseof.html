@@ -2,9 +2,44 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+
+  {{- $title := cond .IsHome .Site.Title (printf "%s · %s" .Title .Site.Title) -}}
+  {{- $desc := .Site.Params.description -}}
+  {{- with .Plain -}}{{- $desc = . | truncate 160 -}}{{- end -}}
+  {{- with .Description -}}{{- $desc = . -}}{{- end -}}
+
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <meta name="author" content="{{ .Site.Params.author }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  {{- with .Params.image }}
+  <meta property="og:image" content="{{ . | absURL }}">
+  {{- end }}
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $title }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  {{- with .Params.image }}
+  <meta name="twitter:image" content="{{ . | absURL }}">
+  {{- end }}
+
+  <!-- JSON-LD -->
+  {{- if .IsHome -}}
+  {{ dict "@context" "https://schema.org" "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL "description" .Site.Params.description | jsonify | printf "<script type=\"application/ld+json\">%s</script>" | safeHTML }}
+  {{- else if .IsPage -}}
+  {{ dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "url" .Permalink "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "author" (dict "@type" "Person" "name" .Site.Params.author) "description" $desc | jsonify | printf "<script type=\"application/ld+json\">%s</script>" | safeHTML }}
+  {{- end }}
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
@@ -24,7 +59,7 @@
   <div id="privacy-overlay" onclick="togglePrivacy(event)">
     <div id="privacy-modal">
       <div id="privacy-bar">
-        <span class="term-user">return1101@fedora</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
+        <span class="term-user">return1101@arch</span><span class="term-sep">:</span><span class="term-path">~</span><span class="term-dollar">$</span>
         <span style="color:var(--t2);font-size:0.82rem;margin-left:8px">cat privacy.md</span>
         <button onclick="togglePrivacy(event)" id="privacy-close">✕</button>
       </div>
