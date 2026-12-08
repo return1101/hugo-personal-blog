@@ -3,11 +3,11 @@ title: "The Extraction Architect: Scaling Spiders with DevOps"
 date: 2026-03-25
 tags: ["devops", "scraping", "infrastructure", "automation"]
 draft: false
-image: "/images/devops/devops.jpg"
+image: "/images/devops/devops.webp"
 description: "Kubernetes-based scraping clusters, Prometheus monitoring, auto-scaling and self-healing infrastructure — DevOps engineering applied to data extraction."
 ---
 
-![DevOps Pipeline for Web Scraping](/images/devops/devops.jpg)
+![DevOps Pipeline for Web Scraping](/images/devops/devops.webp)
 
 At some point, the script isn't the problem anymore.
 

@@ -269,17 +269,14 @@ render();
 function toggleAcc(btn) {
   const item = btn.closest('.acc-item');
   const body = item.querySelector('.acc-body');
-  const chevron = btn.querySelector('.acc-chevron');
   const isOpen = item.classList.contains('open');
   document.querySelectorAll('.acc-item.open').forEach(i => {
     i.classList.remove('open');
     i.querySelector('.acc-body').style.maxHeight = null;
-    i.querySelector('.acc-chevron').textContent = '▶';
   });
   if (!isOpen) {
     item.classList.add('open');
     body.style.maxHeight = body.scrollHeight + 'px';
-    chevron.textContent = '▼';
   }
 }
 </script>

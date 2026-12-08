@@ -56,7 +56,7 @@ Numbers are more useful than opinions, so here's how common stacks compare on ra
 | Playwright | Node.js | 310 | 980 MB | Yes |
 | reqwest + scraper | Rust | 6,100 | 18 MB | No |
 
-The pattern holds up every time. Compiled languages win on throughput and memory. Browser-based tools are 10-15x slower but necessary when you actually need JS execution. Match the tool to the target, ~~not to what you already know~~ not to what's comfortable.
+The pattern holds up every time. Compiled languages win on throughput and memory. Browser-based tools are 4-20x slower but necessary when you actually need JS execution. Match the tool to the target, ~~not to what you already know~~ not to what's comfortable.
 
 ---
 

@@ -1,0 +1,6 @@
+[Unit]
+Description=Publish return1101.com if main changed
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh %h/blog/update.sh
