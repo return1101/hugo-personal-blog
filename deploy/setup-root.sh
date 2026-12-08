@@ -5,6 +5,7 @@
 set -eu
 D=$(dirname "$(readlink -f "$0")")
 USER_NAME=return1101
+command -v rsync >/dev/null || apt-get install -y rsync   # the deploy upload needs it and rrsync
 
 # reuse the Cloudflare token file that the giveme200 certificate already uses
 CRED=$(sed -n 's/^dns_cloudflare_credentials *= *//p' /etc/letsencrypt/renewal/giveme200.return1101.com.conf)
