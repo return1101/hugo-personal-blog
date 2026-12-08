@@ -1,5 +1,6 @@
 #!/bin/sh
 # On the server, once: sudo sh ~/blog/app/deploy/setup-root.sh
+# Publishing is done by .github/workflows/deploy.yml.
 # Needs the giveme200 setup (nginx stream on 443, certbot with the Cloudflare plugin).
 set -eu
 D=$(dirname "$(readlink -f "$0")")
@@ -16,5 +17,4 @@ install -m 644 "$D/nginx-blog.conf" /etc/nginx/sites-available/blog
 ln -sf /etc/nginx/sites-available/blog /etc/nginx/sites-enabled/blog
 nginx -t
 systemctl reload nginx
-loginctl enable-linger $USER_NAME
 echo "root setup done"
