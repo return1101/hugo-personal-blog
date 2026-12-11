@@ -96,4 +96,4 @@ The journey isn't over. Every new bot detection system breaks something I built 
 
 ---
 
-> Have questions, want to discuss something, or just want to say hi? **Leave a comment below** or drop me a message at [contact@return1101.com](mailto:contact@return1101.com) — I read everything.
+> Have questions, want to discuss something, or just want to say hi? **Leave a comment below** or find me on [YouTube](https://www.youtube.com/@return1101) and [TikTok](https://www.tiktok.com/@return1101.com) — I read everything.

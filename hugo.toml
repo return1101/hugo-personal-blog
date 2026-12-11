@@ -18,8 +18,8 @@ enableRobotsTXT = true
   location = "~/internet"
   status = "Online"
   github = "https://github.com/return1101"
-  tiktok = "https://www.tiktok.com/@return_1101"
-  email = "contact@return1101.com"
+  tiktok = "https://www.tiktok.com/@return1101.com"
+  youtube = "https://www.youtube.com/@return1101"
   ga_id = ""
   favicon = "favicon.png"
 
