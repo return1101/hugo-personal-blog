@@ -75,3 +75,14 @@ enableRobotsTXT = true
   name = "gaming"
   url = "/gaming/"
   weight = 6
+
+# llms.txt: a plain-text map of the blog for AI assistants, rebuilt from the
+# articles on every build (template: themes/hacker/layouts/index.llms.txt)
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "llms"]

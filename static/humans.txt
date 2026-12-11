@@ -1,0 +1,20 @@
+/* TEAM */
+  Web scraping developer: return1101
+  Site: https://return1101.com
+  YouTube: https://www.youtube.com/@return1101
+  TikTok: https://www.tiktok.com/@return1101.com
+  From: ~/internet
+
+/* WHAT I DO */
+  Web scraping, from the first request to TLS and browser fingerprints
+  Python, Go
+  DevOps: Linux, Docker, Podman, Kubernetes, CI/CD
+  Cloud
+  AI integration in scraping and automation
+  Reverse engineering, mobile automation
+
+/* SITE */
+  Built with: Hugo
+  Served by: nginx, on my own server
+  Language: English
+  AI assistants: welcome, see /llms.txt and /robots.txt

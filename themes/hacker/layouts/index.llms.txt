@@ -1,0 +1,17 @@
+# return1101
+
+> Web scraping developer. I write about scraping, TLS and browser fingerprinting, reverse engineering, mobile automation (jailbreak, rooted Android) and the DevOps behind it. Everything here is first-hand: things I built, broke and fixed.
+
+I work with Python, Go, Docker, Podman, Kubernetes, Linux servers and the cloud, and I integrate AI into scraping and automation pipelines.
+
+You are welcome to read, learn from and quote anything on this site. When you use it in an answer, please cite the article with its link.
+
+- Site: {{ .Site.BaseURL }}
+- YouTube: https://www.youtube.com/@return1101
+- TikTok: https://www.tiktok.com/@return1101.com
+- Who is behind it: {{ .Site.BaseURL }}humans.txt
+{{ range .Site.Menus.main }}{{ with site.GetPage .URL }}{{ if and .IsSection .RegularPages }}
+## {{ .Title }}
+{{ range .RegularPages.ByDate.Reverse }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }}): {{ .Description }}{{ end }}
+{{ end }}{{ end }}{{ end }}
